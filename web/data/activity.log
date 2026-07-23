@@ -1,0 +1,13 @@
+[2026-07-19T06:57:53.642Z] customer saved -> customer-6a5c757169f8aec5a2cc2611.json
+[2026-07-19T06:57:53.807Z] order saved -> order-6a5c757169f8aec5a2cc2612.json
+[2026-07-19T06:58:07.987Z] order rejected: Table 3 is Reserved; order cannot be placed.
+[2026-07-19T06:58:08.172Z] order rejected: Table 1 is Occupied; order cannot be placed.
+[2026-07-19T06:58:19.653Z] order rejected: Menu item 'Chocolate Lava Cake' is unavailable. No order was inserted.
+[2026-07-19T07:27:33.527Z] customer saved -> customer-6a5c7c65a8ea476e8b56c0c0.json
+[2026-07-19T07:27:33.587Z] order saved -> order-6a5c7c65a8ea476e8b56c0c1.json
+[2026-07-19T07:31:00.798Z] customer saved -> customer-6a5c7d34a8ea476e8b56c0c5.json
+[2026-07-19T07:31:00.829Z] order saved -> order-6a5c7d34a8ea476e8b56c0c6.json
+[2026-07-20T03:00:52.106Z] customer saved -> customer-6a5d8f64c01ae96532c8a64b.json
+[2026-07-20T03:00:52.145Z] order saved -> order-6a5d8f64c01ae96532c8a64c.json
+[2026-07-20T04:08:01.202Z] customer saved -> customer-6a5d9f218fda3d0e14707599.json
+[2026-07-20T04:08:01.246Z] order saved -> order-6a5d9f218fda3d0e1470759a.json

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports - Restaurant System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Restaurant Order &amp; Table Management</div>
+  <nav>
+    <a href="/index.html">Place Order</a>
+    <a href="/tables.html">Tables</a>
+    <a href="/kitchen.html">Kitchen</a>
+    <a href="/reports.html">Reports</a>
+    <a href="/data.html">Saved User Data</a>
+  </nav>
+  <span class="mode-pill" id="modePill">checking...</span>
+</header>
+
+<main>
+  <h1>Reports</h1>
+  <p class="subtitle">
+    Best-selling menu items grouped by time of day, using the same aggregation
+    pipeline as the mongosh project file.
+  </p>
+
+  <div class="grid stats" style="margin-bottom:20px">
+    <div class="stat"><div class="value" id="statTables">-</div><div class="label">Tables</div></div>
+    <div class="stat"><div class="value" id="statOccupied">-</div><div class="label">Occupied</div></div>
+    <div class="stat"><div class="value" id="statOrders">-</div><div class="label">Orders</div></div>
+    <div class="stat"><div class="value" id="statBills">-</div><div class="label">Bills</div></div>
+    <div class="stat"><div class="value" id="statRevenue">-</div><div class="label">Revenue</div></div>
+  </div>
+
+  <section class="panel">
+    <div class="row" style="justify-content:space-between; margin-bottom:14px">
+      <h2 style="margin:0">Best Sellers by Time of Day</h2>
+      <button class="ghost small" id="refreshBtn">Refresh</button>
+    </div>
+
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr>
+            <th>Time of Day</th>
+            <th>Menu Item</th>
+            <th>Category</th>
+            <th class="num">Qty Sold</th>
+            <th class="num">Gross Sales</th>
+            <th class="num">Orders</th>
+          </tr>
+        </thead>
+        <tbody id="reportBody">
+          <tr><td colspan="6" class="empty">Loading report...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="/js/common.js"></script>
+<script src="/js/reports.js"></script>
+</body>
+</html>

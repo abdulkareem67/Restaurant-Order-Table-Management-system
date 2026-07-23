@@ -1,0 +1,14 @@
+{
+  "name": "restaurant-order-table-management-web",
+  "version": "1.0.0",
+  "description": "Web frontend and backend for the Restaurant Order & Table Management MongoDB project",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node lib/seed.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.13.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "mode": "standalone-demo-with-atomic-writes",
+  "orderId": "6a5d9f218fda3d0e1470759a",
+  "tableNumber": 2,
+  "waiterName": "adsadi",
+  "customerName": "Abdul Kareem shahzad",
+  "timeOfDay": "Breakfast",
+  "createdAt": "2026-07-20T04:08:01.223Z",
+  "lineItems": [
+    {
+      "name": "Truffle Fries",
+      "category": "Starter",
+      "quantity": 1,
+      "unitPrice": 7.5,
+      "lineTotal": 7.5,
+      "prepTimeMinutes": 8
+    },
+    {
+      "name": "Smash Burger",
+      "category": "Main",
+      "quantity": 1,
+      "unitPrice": 14,
+      "lineTotal": 14,
+      "prepTimeMinutes": 15
+    }
+  ],
+  "subtotal": 21.5,
+  "tax": 2.15,
+  "total": 23.65
+}

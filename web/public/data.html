@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saved User Data - Restaurant System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Restaurant Order &amp; Table Management</div>
+  <nav>
+    <a href="/index.html">Place Order</a>
+    <a href="/tables.html">Tables</a>
+    <a href="/kitchen.html">Kitchen</a>
+    <a href="/reports.html">Reports</a>
+    <a href="/data.html">Saved User Data</a>
+  </nav>
+  <span class="mode-pill" id="modePill">checking...</span>
+</header>
+
+<main>
+  <h1>Saved User Data</h1>
+  <p class="subtitle">
+    Every customer and order the website saves is written to MongoDB and also
+    mirrored as a .json file inside
+    <code class="path">web\data\</code> &mdash; open that folder in File Explorer
+    to see the same records on disk.
+  </p>
+
+  <div class="grid two">
+
+    <section class="panel">
+      <div class="row" style="justify-content:space-between; margin-bottom:14px">
+        <h2 style="margin:0">Files in the data folder</h2>
+        <button class="ghost small" id="refreshBtn">Refresh</button>
+      </div>
+
+      <div class="table-scroll">
+        <table class="data">
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>File name</th>
+              <th class="num">Size</th>
+              <th>Saved at</th>
+            </tr>
+          </thead>
+          <tbody id="filesBody">
+            <tr><td colspan="4" class="empty">Loading files...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>File contents</h2>
+      <p class="subtitle" id="viewerHint">Click any file name on the left to read it.</p>
+      <pre class="json" id="viewer">// no file selected</pre>
+    </section>
+
+  </div>
+
+  <section class="panel" style="margin-top:18px">
+    <h2>Customers in MongoDB</h2>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Saved at</th>
+          </tr>
+        </thead>
+        <tbody id="customersBody">
+          <tr><td colspan="4" class="empty">Loading customers...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="/js/common.js"></script>
+<script src="/js/data.js"></script>
+</body>
+</html>

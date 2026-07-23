@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tables - Restaurant System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Restaurant Order &amp; Table Management</div>
+  <nav>
+    <a href="/index.html">Place Order</a>
+    <a href="/tables.html">Tables</a>
+    <a href="/kitchen.html">Kitchen</a>
+    <a href="/reports.html">Reports</a>
+    <a href="/data.html">Saved User Data</a>
+  </nav>
+  <span class="mode-pill" id="modePill">checking...</span>
+</header>
+
+<main>
+  <h1>Table Dashboard</h1>
+  <p class="subtitle">
+    Assigning a waiter uses a conditional write, so a second waiter is rejected
+    instead of silently overwriting the first. This is the lost-update fix.
+  </p>
+
+  <div id="tableMsg" class="msg"></div>
+
+  <div class="grid two">
+    <section class="panel">
+      <h2>All Tables</h2>
+      <div class="grid cards" id="tableGrid">
+        <div class="empty">Loading tables...</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Assign a Waiter</h2>
+      <p class="subtitle" style="margin-bottom:0">
+        Open this page in two browser windows and submit both at once to see the
+        conflict rejection.
+      </p>
+
+      <label for="assignTable">Table number</label>
+      <select id="assignTable"></select>
+
+      <label for="assignWaiter">Waiter name</label>
+      <input id="assignWaiter" placeholder="e.g. Waiter A">
+
+      <label for="assignCustomer">Customer name</label>
+      <input id="assignCustomer" placeholder="e.g. Customer A">
+
+      <div class="row" style="margin-top:18px">
+        <button id="assignBtn">Assign Table</button>
+        <button class="ghost" id="refreshBtn">Refresh</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="/js/common.js"></script>
+<script src="/js/tables.js"></script>
+</body>
+</html>

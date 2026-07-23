@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place Order - Restaurant System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Restaurant Order &amp; Table Management</div>
+  <nav>
+    <a href="/index.html">Place Order</a>
+    <a href="/tables.html">Tables</a>
+    <a href="/kitchen.html">Kitchen</a>
+    <a href="/reports.html">Reports</a>
+    <a href="/data.html">Saved User Data</a>
+  </nav>
+  <span class="mode-pill" id="modePill">checking...</span>
+</header>
+
+<main>
+  <h1>Place an Order</h1>
+  <p class="subtitle">
+    Customer details are saved to MongoDB and mirrored into the
+    <code class="path">web/data/</code> folder as a .json file.
+  </p>
+
+  <div id="orderMsg" class="msg"></div>
+
+  <div class="grid two">
+
+    <section class="panel">
+      <h2>Menu</h2>
+      <div class="grid cards" id="menuGrid">
+        <div class="empty">Loading menu...</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Order Details</h2>
+
+      <label for="customerName">Customer name</label>
+      <input id="customerName" placeholder="e.g. Ayesha Khan">
+
+      <label for="customerPhone">Phone</label>
+      <input id="customerPhone" placeholder="e.g. 0300 1234567">
+
+      <label for="customerEmail">Email (optional)</label>
+      <input id="customerEmail" placeholder="e.g. ayesha@example.com">
+
+      <label for="tableSelect">Table</label>
+      <select id="tableSelect"></select>
+
+      <label for="waiterName">Waiter</label>
+      <input id="waiterName" placeholder="e.g. Amina">
+
+      <h2 style="margin-top:24px">Cart</h2>
+      <div id="cartLines"><div class="empty">No items added yet.</div></div>
+
+      <div class="totals" id="totals" style="display:none">
+        <div><span>Subtotal</span><span id="subtotal">0.00</span></div>
+        <div><span>Tax (10%)</span><span id="tax">0.00</span></div>
+        <div class="grand"><span>Total</span><span id="total">0.00</span></div>
+      </div>
+
+      <div class="row" style="margin-top:18px">
+        <button id="placeBtn">Place Order</button>
+        <button class="ghost" id="clearBtn">Clear Cart</button>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="panel" id="receiptPanel" style="display:none; margin-top:18px">
+    <h2>Saved Order Receipt</h2>
+    <pre class="json" id="receipt"></pre>
+  </section>
+</main>
+
+<script src="/js/common.js"></script>
+<script src="/js/order.js"></script>
+</body>
+</html>

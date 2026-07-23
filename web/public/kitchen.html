@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitchen - Restaurant System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Restaurant Order &amp; Table Management</div>
+  <nav>
+    <a href="/index.html">Place Order</a>
+    <a href="/tables.html">Tables</a>
+    <a href="/kitchen.html">Kitchen</a>
+    <a href="/reports.html">Reports</a>
+    <a href="/data.html">Saved User Data</a>
+  </nav>
+  <span class="mode-pill" id="modePill">checking...</span>
+</header>
+
+<main>
+  <h1>Kitchen Ticket</h1>
+  <p class="subtitle">
+    Pending items across all active orders, longest preparation time first so
+    the kitchen starts the slowest dish earliest. Auto-refreshes every 10 seconds.
+  </p>
+
+  <div id="kitchenMsg" class="msg"></div>
+
+  <section class="panel">
+    <div class="row" style="justify-content:space-between; margin-bottom:14px">
+      <h2 style="margin:0">Active Items</h2>
+      <button class="ghost small" id="refreshBtn">Refresh Now</button>
+    </div>
+
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr>
+            <th>Table</th>
+            <th>Item</th>
+            <th>Category</th>
+            <th class="num">Qty</th>
+            <th class="num">Prep (min)</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="ticketBody">
+          <tr><td colspan="7" class="empty">Loading kitchen ticket...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="/js/common.js"></script>
+<script src="/js/kitchen.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "mode": "standalone-demo-with-atomic-writes",
+  "orderId": "6a5c757169f8aec5a2cc2612",
+  "tableNumber": 2,
+  "waiterName": "Sana",
+  "customerName": "Test User",
+  "timeOfDay": "Lunch",
+  "createdAt": "2026-07-19T06:57:53.775Z",
+  "lineItems": [
+    {
+      "name": "Smash Burger",
+      "category": "Main",
+      "quantity": 1,
+      "unitPrice": 14,
+      "lineTotal": 14,
+      "prepTimeMinutes": 15
+    },
+    {
+      "name": "Iced Tea",
+      "category": "Drink",
+      "quantity": 2,
+      "unitPrice": 3,
+      "lineTotal": 6,
+      "prepTimeMinutes": 2
+    }
+  ],
+  "subtotal": 20,
+  "tax": 2,
+  "total": 22
+}

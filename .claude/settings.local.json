@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(T=\"C:/Users/abdu/Downloads/Compressed/TodoListAppJS\"; echo \"########## useTasks.js ##########\"; cat \"$T/src/useTasks.js\")"
+    ]
+  }
+}
